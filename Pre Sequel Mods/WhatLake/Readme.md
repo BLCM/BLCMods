@@ -8,6 +8,67 @@ Difficulty-wise, I would consider it slightly harder than vanilla TPS at base, b
 
 Patch notes will be listed below, higher is more recent. 
 _______________________________________________________________________________________________________________
+--11/30 Patch: Everybody Wants To Be Wanted (Until it Crashes the Game)--
+
+--Presentations--
+
+Fixed an issue where select Grenades, most notably Nasty Surprise, erroneously had the Slag prefix.
+
+--Unique Gear--
+
+--Guns--
+-Assault Rifles-
+
+Succubus damage and Fire Rate rebalanced- now Fire Rate is around 6.0 and damage is roughly 30% higher.
+^ peak DPS is mostly unchanged, if slightly lower.
+
+Succubus Ricochet Chance reduced from 50% to 33%.
+
+Succubus Transfusion Orb speed increased from 1500 to 2500. Also affects Aries pistol.
+
+-Pistols-
+
+Pebble Pistol reload projectile radius reduced from 500 to 350.
+
+Pebble Pistol reload projectile self-damage reduced from 33% to 20%.
+
+Shotguns
+
+Boomacorn projectile count reduced by 2 (6->4).
+
+Boomacorn damage scalar increased from 2.66 to 4.25.
+
+Boomacorn Status Effect boost while held increased from 20% to 25%.
+
+Boomacorn explosion radius increased from 175 to 235 units.
+
+Boomacorn Status Effect Damage scalar increased from 1.5 to 2.5.
+
+Boomacorn Explosion damage value increased by 40%.
+^ I know this gun gets changed constantly, but this version should both reduce lag and work as a Status tool.
+
+Jack O Cannon damage scalar increased from 8.55 to 9.0.
+
+Jack O Cannon projectile speed increased from 1000 to 2000. 
+
+-Sniper Rifles-
+
+Addressed a crash caused by an illegitimate stat on the Most Wanted sniper rifle.
+
+-Submachine Guns-
+
+Heartstopper damage bonus increased from 15% to 22.5%.
+
+Heartstopper Status Effect Damage bonus increased from 15% to 25%.
+
+--Shields--
+
+Reverted previous Defense Network projectile speed buff. It kind of hits things again.
+
+Fixed a scaling issue causing Defense Network spike explosions to deal roughly 50% of intended damage.
+
+Defense Network spike explosions now correctly scale off of Bullet Damage, not Grenade Damage.
+_______________________________________________________________________________________________________________
 --11/25 Patch: Postmortem--
 
 --General Presentations--
