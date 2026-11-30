@@ -14,6 +14,14 @@ ________________________________________________________________________________
 
 Fixed an issue where select Grenades, most notably Nasty Surprise, erroneously had the Slag prefix.
 
+--Characters--
+
+-Athena-
+
+Fixed a text error erroneously stating the Aspis dealt Shock Damage.
+
+Fixed the COM presentation for Omega Senshu incorrectly showing it as part of the wrong tree. 
+
 --Unique Gear--
 
 --Guns--
